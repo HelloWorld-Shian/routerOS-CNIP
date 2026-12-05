@@ -1,5 +1,5 @@
-# Generated 2026-12-05 04:01:07 (China Time)
-# Total entries: 206
+# Generated 2026-12-06 03:39:08 (China Time)
+# Total entries: 204
 /ip firewall address-list remove [find list=GAME-IPv4]
 /ip firewall address-list add address=5.42.160.0/22 list=GAME-IPv4
 /ip firewall address-list add address=5.42.164.0/22 list=GAME-IPv4
@@ -40,7 +40,6 @@
 /ip firewall address-list add address=37.244.10.0/24 list=GAME-IPv4
 /ip firewall address-list add address=37.244.13.0/24 list=GAME-IPv4
 /ip firewall address-list add address=37.244.14.0/24 list=GAME-IPv4
-/ip firewall address-list add address=37.244.15.0/24 list=GAME-IPv4
 /ip firewall address-list add address=37.244.16.0/24 list=GAME-IPv4
 /ip firewall address-list add address=37.244.17.0/24 list=GAME-IPv4
 /ip firewall address-list add address=37.244.19.0/24 list=GAME-IPv4
@@ -160,7 +159,6 @@
 /ip firewall address-list add address=155.133.252.0/24 list=GAME-IPv4
 /ip firewall address-list add address=155.133.254.0/24 list=GAME-IPv4
 /ip firewall address-list add address=155.133.255.0/24 list=GAME-IPv4
-/ip firewall address-list add address=158.115.192.0/23 list=GAME-IPv4
 /ip firewall address-list add address=158.115.194.0/23 list=GAME-IPv4
 /ip firewall address-list add address=158.115.196.0/23 list=GAME-IPv4
 /ip firewall address-list add address=158.115.198.0/24 list=GAME-IPv4
