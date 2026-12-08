@@ -1,5 +1,5 @@
-# Generated 2026-12-05 04:01:07 (China Time)
-# Total entries: 2047
+# Generated 2026-12-09 06:44:25 (China Time)
+# Total entries: 2048
 /ipv6 firewall address-list remove [find list=CN-IPv6]
 /ipv6 firewall address-list add address=2001:250:2000::/35 list=CN-IPv6
 /ipv6 firewall address-list add address=2001:250:4000::/34 list=CN-IPv6
@@ -90,6 +90,7 @@
 /ipv6 firewall address-list add address=2001:df7:6600::/48 list=CN-IPv6
 /ipv6 firewall address-list add address=2001:df7:d940::/48 list=CN-IPv6
 /ipv6 firewall address-list add address=2001:df7:e580::/48 list=CN-IPv6
+/ipv6 firewall address-list add address=2001:df7:fd40::/48 list=CN-IPv6
 /ipv6 firewall address-list add address=2001:e08::/32 list=CN-IPv6
 /ipv6 firewall address-list add address=2001:e18::/32 list=CN-IPv6
 /ipv6 firewall address-list add address=2001:e80::/32 list=CN-IPv6

@@ -1,4 +1,4 @@
-# Generated 2026-12-05 04:01:07 (China Time)
+# Generated 2026-12-09 06:44:25 (China Time)
 # Total entries: 8797
 /ip firewall address-list remove [find list=CN-IPv4]
 /ip firewall address-list add address=1.0.1.0/24 list=CN-IPv4
