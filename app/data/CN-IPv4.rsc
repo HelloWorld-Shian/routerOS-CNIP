@@ -1,5 +1,5 @@
-# Generated 2026-12-09 06:44:25 (China Time)
-# Total entries: 8797
+# Generated 2026-12-15 17:03:51 (China Time)
+# Total entries: 8796
 /ip firewall address-list remove [find list=CN-IPv4]
 /ip firewall address-list add address=1.0.1.0/24 list=CN-IPv4
 /ip firewall address-list add address=1.0.2.0/23 list=CN-IPv4
@@ -4268,7 +4268,6 @@
 /ip firewall address-list add address=138.252.162.0/23 list=CN-IPv4
 /ip firewall address-list add address=138.252.72.0/23 list=CN-IPv4
 /ip firewall address-list add address=138.252.78.0/23 list=CN-IPv4
-/ip firewall address-list add address=138.252.96.0/23 list=CN-IPv4
 /ip firewall address-list add address=139.129.0.0/16 list=CN-IPv4
 /ip firewall address-list add address=139.148.0.0/16 list=CN-IPv4
 /ip firewall address-list add address=139.155.0.0/16 list=CN-IPv4
